@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "consistent-hashring: a tested consistent-hashing ring with a movement/balance study"
+authors:
+  - family-names: Sharma
+    given-names: Subham
+version: 0.1.0
+date-released: 2026-11-28
+license: MIT
+repository-code: "https://github.com/Subhamsharm25/consistent-hashring"
+keywords:
+  - consistent-hashing
+  - hash-ring
+  - sharding
+  - distributed-systems
+  - load-balancing

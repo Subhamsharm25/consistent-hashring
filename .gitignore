@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtualenvs
+.venv/
+venv/
+
+# Test / coverage / CI artifacts
+.pytest_cache/
+.hypothesis/
+.coverage
+coverage.xml
+reports/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Note: results/ (bench.json + plots) IS committed on purpose - they are the
+# reproducible study the README cites.

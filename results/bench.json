@@ -1,0 +1,78 @@
+{
+  "config": {
+    "n_keys": 100000,
+    "cluster": 10,
+    "vnode_settings": [
+      1,
+      5,
+      20,
+      50,
+      100,
+      200,
+      500
+    ]
+  },
+  "movement": {
+    "n_nodes": 10,
+    "ideal_add": 0.09090909090909091,
+    "consistent_add": 0.08747,
+    "consistent_remove": 0.1002,
+    "modulo_add": 0.90864
+  },
+  "balance": [
+    {
+      "vnodes": 1,
+      "ring_points": 10,
+      "max_over_mean": 2.0895,
+      "min_over_mean": 0.217,
+      "cv_pct": 51.566952207785164
+    },
+    {
+      "vnodes": 5,
+      "ring_points": 50,
+      "max_over_mean": 1.6131,
+      "min_over_mean": 0.3639,
+      "cv_pct": 33.40705853558496
+    },
+    {
+      "vnodes": 20,
+      "ring_points": 200,
+      "max_over_mean": 1.2365,
+      "min_over_mean": 0.7174,
+      "cv_pct": 18.186539527903598
+    },
+    {
+      "vnodes": 50,
+      "ring_points": 500,
+      "max_over_mean": 1.2237,
+      "min_over_mean": 0.8533,
+      "cv_pct": 11.988536190878351
+    },
+    {
+      "vnodes": 100,
+      "ring_points": 1000,
+      "max_over_mean": 1.1443,
+      "min_over_mean": 0.8717,
+      "cv_pct": 8.128072342197749
+    },
+    {
+      "vnodes": 200,
+      "ring_points": 2000,
+      "max_over_mean": 1.1003,
+      "min_over_mean": 0.9442,
+      "cv_pct": 4.1372913844688295
+    },
+    {
+      "vnodes": 500,
+      "ring_points": 5000,
+      "max_over_mean": 1.0887,
+      "min_over_mean": 0.9546,
+      "cv_pct": 3.6853358055949257
+    }
+  ],
+  "throughput": {
+    "lookups": 20000,
+    "seconds": 0.06720180000411347,
+    "lookups_per_sec": 297611.0758755835
+  }
+}
